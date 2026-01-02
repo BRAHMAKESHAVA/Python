@@ -1,0 +1,108 @@
+MCA
+====
+{
+  "departMentName": "Computer Science",
+  "courses": [
+    {
+      "courseName": "MCA",
+      "durationYears": 2,
+      "semesters": [
+        {
+          "semesterNumber": 1,
+          "subjects": [
+            { "name": "Mathematical Foundations", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Programming in C", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Data Structures", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Computer Organization", "credits": 3, "subjectType": "THEORY" },
+            { "name": "C & DS Lab", "credits": 2, "subjectType": "LAB" }
+          ]
+        },
+        {
+          "semesterNumber": 2,
+          "subjects": [
+            { "name": "Java Programming", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Database Management Systems", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Operating Systems", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Software Engineering", "credits": 3, "subjectType": "THEORY" },
+            { "name": "Java & DBMS Lab", "credits": 2, "subjectType": "LAB" }
+          ]
+        },
+        {
+          "semesterNumber": 3,
+          "subjects": [
+            { "name": "Web Technologies", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Computer Networks", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Data Science", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Elective I", "credits": 4, "subjectType": "ELECTIVE" },
+            { "name": "Mini Project", "credits": 3, "subjectType": "PROJECT" }
+          ]
+        },
+        {
+          "semesterNumber": 4,
+          "subjects": [
+            { "name": "Cloud Computing", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Artificial Intelligence & Machine Learning", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Elective II", "credits": 4, "subjectType": "ELECTIVE" },
+            { "name": "Major Project", "credits": 6, "subjectType": "PROJECT" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
+
+MBA
+===
+{
+  "name": "Management",
+  "courses": [
+    {
+      "name": "MBA",
+      "durationYears": 2,
+      "semesters": [
+        {
+          "number": 1,
+          "subjects": [
+            { "name": "Principles of Management", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Organizational Behavior", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Accounting for Managers", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Business Economics", "credits": 3, "subjectType": "THEORY" },
+            { "name": "Business Communication", "credits": 3, "subjectType": "THEORY" }
+          ]
+        },
+        {
+          "number": 2,
+          "subjects": [
+            { "name": "Marketing Management", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Financial Management", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Human Resource Management", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Operations Management", "credits": 3, "subjectType": "THEORY" },
+            { "name": "Business Research Methods", "credits": 3, "subjectType": "THEORY" }
+          ]
+        },
+        {
+          "number": 3,
+          "subjects": [
+            { "name": "Strategic Management", "credits": 4, "subjectType": "THEORY" },
+            { "name": "Entrepreneurship Development", "credits": 3, "subjectType": "THEORY" },
+            { "name": "Marketing / Finance / HR Elective I", "credits": 4, "subjectType": "ELECTIVE" },
+            { "name": "Marketing / Finance / HR Elective II", "credits": 4, "subjectType": "ELECTIVE" },
+            { "name": "Summer Internship", "credits": 3, "subjectType": "PROJECT" }
+          ]
+        },
+        {
+          "number": 4,
+          "subjects": [
+            { "name": "Business Ethics & Corporate Governance", "credits": 3, "subjectType": "THEORY" },
+            { "name": "Elective III", "credits": 4, "subjectType": "ELECTIVE" },
+            { "name": "Elective IV", "credits": 4, "subjectType": "ELECTIVE" },
+            { "name": "Major Project", "credits": 6, "subjectType": "PROJECT" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+==============================================
+
